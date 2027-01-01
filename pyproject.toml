@@ -18,7 +18,7 @@ dependencies = [
     "davey==0.1.7",  # discord.py 2.7.1 voice is silent on davey 0.2: Rapptz/discord.py#10548
     "beautifulsoup4==4.15.0",
     "requests==2.34.2",
-    "timezonefinder==9.2.0",
+    "timezonefinder==9.3.0",
     "tzdata==2026.6",
     "holidays==0.111",
     "pyowm==3.5.0",
